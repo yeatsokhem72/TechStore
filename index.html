@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/output.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="icon" href="https://t3.ftcdn.net/jpg/05/21/98/38/360_F_521983856_XOBUKHTVMC0X3uLssSe35J31ElU0ygGT.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>TechStore</title>
+</head>
+<body class="h-screen overflow-y-scroll">
+     <header class=" bg-blue-50 shadow-md p-5 flex justify-between items-center sticky top-0">
+                <div class="text-2xl font-bold text-blue-600 pl-10 ">
+                    <h1>TechStore</h1>
+                </div>
+                <div class="hidden md:flex">
+                <ul class="flex space-x-4 text-blue-800 ">
+                    <li><a href="#" id="home" class="hover:underline underline-offset-8">Home</a></li>
+                    <li><a href="#" id="product" class="hover:underline underline-offset-8">Product</a></li>
+                    <li><a href="#"about id="about" class="hover:underline underline-offset-8">About</a></li>
+                    <li><a href="#" id="contact" class="hover:underline underline-offset-8">Contact</a></li>
+                </ul>
+                
+                </div>
+                <div class="pr-10 text-blue-700 hidden md:flex">
+                    <i id="AllBuy" class="fa-solid fa-cart-shopping hover:text-amber-500 " ></i>
+                    <i class="fa-solid fa-heart hover:text-pink-600"></i>
+                </div>
+                <div class="flex md:hidden lg:hidden xl:hidden 2xl:hidden">
+                    <i class="fa-solid fa-bars mr-10 font-bold text-blue-600 text-xl"></i>
+                </div>
+        </header>
+        <section>
+            
+        </section>
+
+    <footer class="bg-gray-950 text-white">
+        <div class="mt-10 p-20  grid grid-cols-1 xl:grid-cols-4 gap-20">
+            <div class="text-center ">
+                    <h1 class="text-2xl font-bold text-blue-400 ">TechStore</h1><br>
+                    <p>Your trusted partner for all technology needs</p>
+            </div>
+            <div class="text-center xl:text-left">
+              <h1 class="mb-3 text-2xl font-extralight" >About us</h1>
+              <ul>
+                <li><a class="hover:text-pink-500 font-extralight" href="#home" id="home"      >Home</a></li>
+                <li><a class="hover:text-pink-500 font-extralight" href="#about" id="about"    >About</a></li>
+                <li><a class="hover:text-pink-500 font-extralight" href="#contact" id="contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="text-center xl:text-left">
+              <h1 class="mb-3 text-2xl font-extralight"> Shop</h1>
+              <ul>
+                <li><a class="hover:text-pink-500 font-extralight" href="">Rings</a></li>
+                <li><a class="hover:text-pink-500 font-extralight" href="">Bracelets</a></li>
+                <li><a class="hover:text-pink-500 font-extralight" href="">Earrings</a></li>
+                <li><a class="hover:text-pink-500 font-extralight" href="">Necklaces</a></li>
+              </ul>
+            </div>
+             <div class="text-center xl:text-left">
+              <h1 class="mb-3 text-2xl font-extralight">Address</h1>
+              <ul>
+                <li><a class="hover:text-pink-500 font-extralight" href="">123 Fifth Avenue, New York,</a></li>
+                <li><a class="hover:text-pink-500 font-extralight" href="">NY 10160</a></li>
+                <li><a class="hover:text-pink-500 font-extralight" href="">contact@info.com</a></li>
+                <li><a class="hover:text-pink-500 font-extralight" href="">929-242-6868</a></li>
+              </ul>
+            </div>
+            
+             
+        </div>
+        <hr class="text-gray-400">
+        <div class="text-center p-5">
+            <span class="text-center font-extralight">Copyright © 2025 Blingg Jewelry | Powered by Blingg Jewelry</span>
+        </div>
+    </footer>
+</body>
+</html>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+
+
+$(document).ready(function(){
+        $.ajax({
+            url:'home.html',
+            cache:false,
+            success:function(res){
+                $('section').html(res);
+            }
+        })
+
+        $("#home").click(function(){
+            $.ajax({
+                url:'home.html',
+                cache:false,
+                success:function(res){
+                    $('section').html(res);
+                }
+            })
+        })
+         
+         $("#product").click(function(){
+            $.ajax({
+                url:'product.html',
+                cache:false,
+                success:function(res){
+                    $('section').html(res);
+                }
+            })
+        })
+
+         $("#about").click(function(){
+            $.ajax({
+                url:'about.html',
+                cache:false,
+                success:function(res){
+                    $('section').html(res);
+                }
+            })
+        })
+
+        $("#contact").click(function(){
+            $.ajax({
+                url:'contact.html',
+                cache:false,
+                success:function(res){
+                    $('section').html(res);
+                }
+            })
+        })
+    })
+const products = [
+  // ===== Phones (4) =====
+  {
+    name: "iPhone 15 Pro",
+    category: "Phone",
+    price: "$999.99",
+    description: "The latest iPhone with advanced camera system and A17 Pro chip.",
+    image: "https://cdn.movertix.com/media/catalog/product/cache/image/1200x/i/p/iphone-15-pro-max-blue-titanium-256gb-camera.jpg",
+    view: 120
+  },
+  {
+    name: "Samsung Galaxy S24",
+    category: "Phone",
+    price: "$899.99",
+    description: "High-performance Android smartphone with Snapdragon 8 Gen 3.",
+    image: "https://khmersamnang.com/wp-content/uploads/2024/06/s24-ultra-black.png",
+    view: 95
+  },
+  {
+    name: "Google Pixel 8 Pro",
+    category: "Phone",
+    price: "$799.99",
+    description: "Flagship Pixel with Tensor G3 and AI camera features.",
+    image: "https://fdn2.gsmarena.com/vv/pics/google/google-pixel-8-pro-1.jpg",
+    view: 88
+  },
+  {
+    name: "OnePlus 12",
+    category: "Phone",
+    price: "$749.99",
+    description: "Fast and smooth smartphone with Snapdragon 8 Gen 3.",
+    image: "https://www.vopmart.com/media/catalog/product/cache/ee14c5ab36c97d39d331f867fa3bee63/p/j/pjd110.jpg",
+    view: 77
+  },
+
+  // ===== Earbuds (3) =====
+  {
+    name: "AirPods Pro",
+    category: "Earbuds",
+    price: "$249.99",
+    description: "Premium wireless earbuds with active noise cancellation.",
+    image: "https://arystorephone.com/wp-content/uploads/2023/10/AirPods-Pro-2nd-generation-with-MagSafe-Charging-Case-USB%E2%80%91C.jpg?v=1743143209",
+    view: 110
+  },
+  {
+    name: "Samsung Galaxy Buds2",
+    category: "Earbuds",
+    price: "$199.99",
+    description: "Comfortable earbuds with Hi-Fi sound and ANC.",
+    image: "https://lh3.googleusercontent.com/proxy/ZmK8RGVLEr6uoes3kPXh_SGe3DoiV0yI4bfU1vuWzsQUroXR6Ipb-dt56xPhSje-4LzFN1Z2bN7N-A_4zY6a58KDvLwLttwgOew6lEJv9XqDTSwfDS5GZej228t5FJradOz8fQap",
+    view: 64
+  },
+  {
+    name: "Sony WF-1000XM5",
+    category: "Earbuds",
+    price: "$279.99",
+    description: "Top-tier noise-canceling earbuds with premium sound.",
+    image: "https://m.media-amazon.com/images/I/61qv6AMN1SL._UF1000,1000_QL80_.jpg",
+    view: 85
+  },
+
+  // ===== Laptops (5) =====
+  {
+    name: "MacBook Pro 16",
+    category: "Laptop",
+    price: "$2499.99",
+    description: "Powerful laptop for professionals with M3 Pro chip.",
+    image: "https://s3.ap-southeast-1.amazonaws.com/uploads-store/uploads/all/5TJWIJgaxj0bNZy2KsoGQfAiPnS8lJBJfcgWIIeK.png",
+    view: 140
+  },
+  {
+    name: "Dell XPS 15",
+    category: "Laptop",
+    price: "$1799.99",
+    description: "Premium Windows laptop with OLED display.",
+    image: "https://www.technocratng.com/wp-content/uploads/2024/01/DELL-XPS-15-9510-LATEST-MODEL-15.6-CORE-I7-11800H8-CORE-512GB-PCIE-SSD-16GB-RAM-FHD-1920X1200-500-NIT-NON-TOUCH-NVIDIA-RTX-3050-4GB-WINDOWS-11-PROFESSIONAL.jpg",
+    view: 90
+  },
+  {
+    name: "ASUS ROG Strix",
+    category: "Laptop",
+    price: "$1999.99",
+    description: "Gaming laptop with RTX 4070 GPU and fast refresh display.",
+    image: "https://laptopmedia.com/wp-content/uploads/2025/01/1-27-e1736329915265.jpg",
+    view: 75
+  },
+  {
+    name: "HP Spectre x360",
+    category: "Laptop",
+    price: "$1599.99",
+    description: "Convertible 2-in-1 laptop with sleek design.",
+    image: "https://www.hp.com/de-de/shop/Html/Merch/Images/9P2N6EA-ABD_5_1750x1285.jpg",
+    view: 66
+  },
+  {
+    name: "Lenovo ThinkPad X1",
+    category: "Laptop",
+    price: "$1699.99",
+    description: "Business laptop with legendary ThinkPad durability.",
+    image: "https://storage.iserp.cloud/ice/undefined/1743043803612-1730284889667-1.jpg",
+    view: 81
+  },
+
+  // ===== Tablets (6) =====
+  {
+    name: "iPad Air",
+    category: "Tablet",
+    price: "$599.99",
+    description: "Versatile tablet perfect for work and creativity.",
+    image: "https://powermaccenter.com/cdn/shop/files/iPad_mini_Purple_PDP_Image_Position_2_WiFi__WWEN_8e5f6a8a-dab1-4ec1-939b-e8ba83c0a5de.jpg?v=1729009419&width=823",
+    view: 130
+  },
+  {
+    name: "iPad Pro 12.9",
+    category: "Tablet",
+    price: "$1099.99",
+    description: "Large-screen iPad with M2 chip and ProMotion display.",
+    image: "https://shunliphone.com/wp-content/uploads/2024/04/12.9inch.grey-2_20240425_180232_0015.png",
+    view: 101
+  },
+  {
+    name: "Samsung Galaxy Tab",
+    category: "Tablet",
+    price: "$1199.99",
+    description: "Premium Android tablet with AMOLED display.",
+    image: "https://media.ldlc.com/r1600/ld/products/00/06/10/31/LD0006103193.jpg",
+    view: 84
+  },
+  {
+    name: "Microsoft Surface Pro 9",
+    category: "Tablet",
+    price: "$999.99",
+    description: "2-in-1 tablet with detachable keyboard option.",
+    image: "https://www.dolby.com/siteassets/xf-products/pc/surface-pro-9/sur23_pro9_feature_forest_01_rgb.png",
+    view: 72
+  }
+];
+</script>
